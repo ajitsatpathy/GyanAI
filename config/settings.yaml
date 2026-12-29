@@ -1,0 +1,16 @@
+app:
+  name: "GyanAI"
+  version: "1.0.0"
+
+llm:
+  chunk_size: 1000
+  chunk_overlap: 200
+  retrieval_k: 4
+
+memory:
+  max_history: 10
+  cleanup_days: 7
+
+performance:
+  max_concurrent_requests: 5
+  request_timeout: 60

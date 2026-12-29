@@ -1,0 +1,22 @@
+{
+  "topics": [
+    {
+      "id": "bhagavad_gita",
+      "name": "Bhagavad Gita",
+      "description": "The Bhagavad Gita is a 700-verse Hindu scripture that is part of the epic Mahabharata. It contains the teachings of Lord Krishna to Arjuna.",
+      "enabled": true,
+      "documents_path": "data/topics/bhagavad_gita",
+      "index_path": "data/indexes/bhagavad_gita",
+      "language": "en"
+    },
+    {
+      "id": "ramayana",
+      "name": "Ramayana",
+      "description": "The Ramayana is a Sanskrit epic from ancient India, narrating the life of Rama, a legendary prince of Ayodhya city in the kingdom of Kosala.",
+      "enabled": false,
+      "documents_path": "data/topics/ramayana",
+      "index_path": "data/indexes/ramayana",
+      "language": "en"
+    }
+  ]
+}
